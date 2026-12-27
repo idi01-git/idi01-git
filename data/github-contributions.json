@@ -1,17 +1,7 @@
 {
   "username": "idi01-git",
-  "totalContributions": 360,
+  "totalContributions": 357,
   "days": [
-    {
-      "date": "2025-12-26",
-      "contributionCount": 3,
-      "weekday": 5
-    },
-    {
-      "date": "2025-12-27",
-      "contributionCount": 1,
-      "weekday": 6
-    },
     {
       "date": "2025-12-28",
       "contributionCount": 1,
@@ -1831,7 +1821,12 @@
       "date": "2026-12-26",
       "contributionCount": 0,
       "weekday": 6
+    },
+    {
+      "date": "2026-12-27",
+      "contributionCount": 0,
+      "weekday": 0
     }
   ],
-  "updatedAt": "2026-12-26T13:29:35.858Z"
+  "updatedAt": "2026-12-27T13:42:36.823Z"
 }
